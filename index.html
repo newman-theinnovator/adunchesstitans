@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADUN Chess Titans - Checkmate Your Boredom!</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg sticky-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="https://www.universitas.org.cy/wp-content/uploads/2022/09/logo-adun.jpg" alt="ADUN Logo" width="50">
+                    <img src="https://i.ibb.co/0x01CFh/photo-2025-12-02-07-30-52.jpg" alt="Chess Club Logo" width="50">
+                    ADUN Chess Titans <span class="chess-piece">♟️</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home ♔</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About ♕</a></li>
+                        <li class="nav-item"><a class="nav-link" href="events.html">Events ♖</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#members">Members ♗</a></li>
+                        <li class="nav-item"><a class="nav-link" href="tournaments.html">Tournaments ♜</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#join">Join ♘</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact ♙</a></li>
+                    </ul>
+                    <button id="modeToggle" class="btn ms-2">🌙</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="container my-5">
+        <h2 class="text-center">Welcome to the Madhouse of Moves!</h2>
+        <p class="text-center">At ADUN Chess Titans, we don't just play chess – we conquer boards with style, strategy, and a side of insanity! Join us for epic battles, mind-bending puzzles, and tournaments that will leave you saying "Knighty night!" to your opponents.</p>
+        <div class="fact-generator text-center">
+            <button class="btn btn-warning" onclick="generateFact()">Get a Random Chess Fact!</button>
+            <p id="fact"></p>
+        </div>
+    </section>
+
+    <section id="about" class="container my-5">
+        <h2 class="text-center">About Us – The Checkered History</h2>
+        <p>Admiralty University of Nigeria (ADUN) was established in 2017 as a private university by the Nigerian Navy Holdings and Hellenic Education Nigeria, becoming a federal university later. The ADUN Chess Titans club was founded in 2022 by a passionate group of students and faculty inspired by the university's motto "Excellence in Education." Starting with informal meetups in the libraries and hostel rooms, the club quickly grew to host campus-wide tournaments, promoting strategic thinking and camaraderie. Our mission: To foster chess as a tool for intellectual growth, turning pawns into kings among ADUN's luminary leaders.</p>
+        <ul>
+            <li><strong>Fun Fact 1:</strong> Chess was invented by aliens to test human intelligence. (Okay, maybe not, but it sounds crazy!)</li>
+            <li><strong>Fun Fact 2:</strong> Our club mascot is a hyperactive knight that jumps over everything – including deadlines.</li>
+            <li><strong>Fun Fact 3:</strong> We've hosted tournaments where the loser has to do the "Pawn Dance" – ask us what that is!</li>
+        </ul>
+    </section>
+
+    <section id="members" class="container my-5">
+        <h2 class="text-center">Meet the Titans – Our Crazy Crew</h2>
+        <p class="text-center">These are the brains (and brawn) behind the board:</p>
+        <div class="row justify-content-center">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 text-center">
+                    <img src="https://media.istockphoto.com/id/186926133/vector/chess-match.jpg?s=612x612&w=0&k=20&c=4jv9pa6sqn1h_wBJHaGJl4Hn2JPUQ9OTRBuCob8jEg0=" class="card-img-top rounded-circle mx-auto mt-3" alt="Newman Icon" style="width: 100px; height: 100px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Newman "The Bishop Sniper"</h5>
+                        <p class="card-text">Captain. Special move: Diagonal domination. Fun fact: Once checkmated a computer... in his dreams.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 text-center">
+                    <img src="https://media.istockphoto.com/id/544126126/vector/businessman-hand-use-black-queen-checkmate-the-white-king.jpg?s=612x612&w=0&k=20&c=HMSksMpFjCCh4C0BsH4nqpSMs3LJGlXUf9W7LfFoPEE=" class="card-img-top rounded-circle mx-auto mt-3" alt="Stephen Icon" style="width: 100px; height: 100px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Stephen "Queen of Chaos"</h5>
+                        <p class="card-text">Vice Captain. Special move: Forking everything. Fun fact: Collects chess sets from alternate universes.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 text-center">
+                    <img src="https://www.shutterstock.com/image-vector/cute-little-girls-playing-chess-260nw-2160502475.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="Praise Icon" style="width: 100px; height: 100px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Praise "Rook Crusher"</h5>
+                        <p class="card-text">Female Captain. Special move: Straight-line assaults. Fun fact: Turns endgames into epic comebacks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="text-center">Join and become a legend!</p>
+    </section>
+
+    <section id="join" class="container my-5">
+        <h2 class="text-center">Join the Madness – Become a Titan!</h2>
+        <p class="text-center">Fill out this form to enlist. We'll send you a welcome knight... er, night!</p>
+       <form id="joinForm" class="mx-auto" action="https://script.google.com/macros/s/AKfycbykPvH1HjELi24FtblKR82hT_IXB38tO4qqhQT2Lm4eJVyL_P12FX9R12CPIRnIT6LU/exec" method="POST" style="max-width: 600px;">
+  <!-- inputs remain the same, but add name attributes if missing -->
+  <input class="form-control mb-3" type="text" name="Full Name" placeholder="Full Name" required>
+  <input class="form-control mb-3" type="email" name="Email" placeholder="Email" required>
+  <input class="form-control mb-3" type="text" name="Student ID" placeholder="Student ID" required>
+  <input class="form-control mb-3" type="tel" name="Phone Number" pattern="[+0-9]*" placeholder="Phone Number (e.g., +234123456789)" required>
+  <select class="form-select mb-3" name="Year/Level" required>
+    <option value="">Year/Level</option>
+    <option value="100L">100 Level</option>
+    <option value="200L">200 Level</option>
+    <option value="300L">300 Level</option>
+    <option value="400L">400 Level</option>
+    <option value="500L">500 Level</option>
+  </select>
+  <select class="form-select mb-3" name="Chess Level" required>
+    <option value="">Chess Level</option>
+    <option value="beginner">Pawn Newbie</option>
+    <option value="intermediate">Knight Rider</option>
+    <option value="advanced">Queen Slayer</option>
+    <option value="grandmaster">Grandmaster God</option>
+  </select>
+  <input class="form-control mb-3" type="text" name="Lichess Username" placeholder="Lichess Username" required>
+  <input class="form-control mb-3" type="text" name="Chess.com Username" placeholder="Chess.com Username" required>
+  <button class="btn btn-warning w-100" type="submit">Join the Titans!</button>
+</form>
+    </section>
+
+    <section id="contact" class="container my-5">
+        <h2 class="text-center">Contact Us – Don't Be a Pawn, Reach Out!</h2>
+        <p class="text-center">Email: chess.titans@adun.edu.ng</p>
+        <p class="text-center">Phone: +2349164730605</p>
+        <p class="text-center">Follow us on X: @ADUNChessTitans</p>
+        <p class="text-center">Meme of the Day: Why did the chess player go to jail? For bad checks!</p>
+    </section>
+
+    <footer class="text-center py-3">
+        <p>&copy; 2025 ADUN Chess Titans. All rights reversed – because we like to play backwards chess.</p>
+        <p>Phone: +2349164730605 | <a href="https://x.com/ADUNChessTitans" target="_blank">Follow on X</a> | <a href="https://instagram.com/adunchesstitans" target="_blank">Follow on Instagram</a></p>
+    </footer>
+
+    <canvas id="confetti"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
